@@ -269,6 +269,10 @@ footer.pied .marque-pied img{height:52px; filter:brightness(0) invert(1); opacit
 .mb-0{margin-bottom:0;}
 
 /* ---------- Responsive ---------- */
+@media (max-width:1100px) and (min-width:901px){
+  nav.nav-principale a{padding:9px 10px; font-size:.86rem; white-space:nowrap;}
+  .marque-texte{display:none;}
+}
 @media (max-width:900px){
   .entete{background:var(--creme-fond); backdrop-filter:none;}
   nav.nav-principale{
