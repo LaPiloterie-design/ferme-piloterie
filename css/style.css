@@ -141,10 +141,10 @@ nav.nav-principale a.actif{background:var(--vert-feuille); color:#fff;}
   position:relative;
   min-height:86vh;
   display:flex; align-items:flex-end;
-  background:linear-gradient(180deg, rgba(35,26,18,.05) 0%, rgba(35,26,18,.75) 100%), url('../images/troupeau-ciel.jpg') center 30%/cover no-repeat;
+  background:linear-gradient(90deg, rgba(35,26,18,.82) 0%, rgba(35,26,18,.55) 45%, rgba(35,26,18,.05) 75%), url('../images/troupeau-pre-fleuri.jpg') center 44%/cover no-repeat;
   color:#fff;
 }
-.hero-contenu{padding:64px 0 76px; max-width:720px;}
+.hero-contenu{width:100%; padding:64px 24px 76px;}
 .hero .eyebrow-script{
   font-family:'Caveat'; font-size:1.9rem; color:var(--jaune-moutarde); display:block; margin-bottom:6px;
 }
@@ -254,6 +254,7 @@ footer.pied .marque-pied img{height:52px; filter:brightness(0) invert(1); opacit
   background:var(--vert-feuille-deep); color:#fff; border-radius:24px;
   padding:48px; display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap;
 }
+.cta-bandeau > div{flex:1 1 320px;}
 .cta-bandeau h3{color:#fff; margin-bottom:6px;}
 
 /* ---------- Page titre (sous-pages) ---------- */
@@ -269,12 +270,13 @@ footer.pied .marque-pied img{height:52px; filter:brightness(0) invert(1); opacit
 
 /* ---------- Responsive ---------- */
 @media (max-width:900px){
+  .entete{background:var(--creme-fond); backdrop-filter:none;}
   nav.nav-principale{
-    position:fixed; inset:64px 0 0 0; background:var(--creme-fond);
-    transform:translateY(-120%); transition:transform .25s ease;
+    position:fixed; inset:79px 0 0 0; visibility:hidden; background:var(--creme-fond);
+    transform:translateY(-120%); transition:transform .25s ease, visibility .25s;
     padding:24px; overflow-y:auto; z-index:40;
   }
-  nav.nav-principale.ouvert{transform:translateY(0);}
+  nav.nav-principale.ouvert{transform:translateY(0); visibility:visible;}
   nav.nav-principale ul{flex-direction:column;}
   nav.nav-principale a{display:block; text-align:center; padding:16px; font-size:1.1rem;}
   .burger{display:block;}
@@ -284,6 +286,8 @@ footer.pied .marque-pied img{height:52px; filter:brightness(0) invert(1); opacit
   .duo.inverse{direction:ltr;}
   .champ-double, .options-animations{grid-template-columns:1fr;}
   footer.pied .grille{grid-template-columns:1fr; gap:32px;}
-  .cta-bandeau{flex-direction:column; text-align:center;}
+  .cta-bandeau{flex-direction:column; text-align:center; padding:36px 24px;}
+  .cta-bandeau > div{flex:none;}
+  .hero{background:linear-gradient(180deg, rgba(35,26,18,.05) 0%, rgba(35,26,18,.82) 60%), url('../images/troupeau-pre-fleuri.jpg') center 30%/cover no-repeat;}
   .section{padding:56px 0;}
 }
