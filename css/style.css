@@ -280,9 +280,10 @@ footer.pied .marque-pied img{height:52px; filter:brightness(0) invert(1); opacit
   nav.nav-principale ul{flex-direction:column;}
   nav.nav-principale a{display:block; text-align:center; padding:16px; font-size:1.1rem;}
   .burger{display:block;}
-  .grille-2,.grille-3,.grille-4{grid-template-columns:1fr;}
+  .grille-2,.grille-3,.grille-4{grid-template-columns:minmax(0,1fr);}
+  .ruban{white-space:normal; max-width:100%; padding:14px 36px;}
   .chiffres{grid-template-columns:repeat(2,1fr);}
-  .duo{grid-template-columns:1fr;}
+  .duo{grid-template-columns:minmax(0,1fr); gap:32px;}
   .duo.inverse{direction:ltr;}
   .champ-double, .options-animations{grid-template-columns:1fr;}
   footer.pied .grille{grid-template-columns:1fr; gap:32px;}
