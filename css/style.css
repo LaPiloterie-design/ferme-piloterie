@@ -296,3 +296,98 @@ footer.pied .marque-pied img{height:52px; filter:brightness(0) invert(1); opacit
   .hero{background:linear-gradient(180deg, rgba(35,26,18,.05) 0%, rgba(35,26,18,.82) 60%), url('../images/troupeau-pre-fleuri.jpg') center 30%/cover no-repeat;}
   .section{padding:56px 0;}
 }
+
+/* ==========================================================================
+   Mises en page variées (décembre 2026) : un seul ruban par page,
+   peu de cartes, des photos en grand
+   ========================================================================== */
+h1.ruban{margin:0; line-height:1.25;}
+.titre{max-width:640px; margin-bottom:36px;}
+.titre p{margin:0;}
+.lien{color:var(--vert-feuille-deep); font-weight:700; text-underline-offset:4px;}
+.prix{font-weight:700; color:var(--brun-bark); margin:0;}
+
+/* Photo en haut de page */
+.tete{position:relative; display:flex; align-items:flex-end; min-height:58vh; background:var(--brun-bark-deep); color:#fff; overflow:hidden;}
+.tete > img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;}
+.tete::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(35,26,18,0) 25%, rgba(35,26,18,.82) 100%);}
+.tete .container{position:relative; z-index:1; width:100%; padding-top:120px; padding-bottom:44px;}
+.tete p{max-width:620px; margin:22px 0 0; font-size:1.12rem; color:#FBF6EA;}
+
+/* Photo pleine largeur à côté d'un texte */
+.vitrine{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); background:var(--creme-carte);}
+.vitrine > img{width:100%; height:100%; min-height:460px; object-fit:cover;}
+.vitrine > div{padding:72px 56px; max-width:600px; align-self:center;}
+.vitrine.inverse > img{order:2;}
+.vitrine.inverse > div{justify-self:end;}
+
+/* Paroles de Stéphanie */
+.parole{display:grid; grid-template-columns:260px minmax(0,1fr); gap:56px; align-items:center; max-width:960px; margin:0 auto;}
+.parole img{width:260px; height:260px; border-radius:50%; object-fit:cover; object-position:42% 30%;}
+.parole blockquote{margin:0; font-family:'Baloo 2',sans-serif; font-weight:600; font-size:clamp(1.25rem,2.1vw,1.6rem); line-height:1.4; color:var(--brun-bark);}
+.parole cite{display:block; margin-top:14px; font:700 1.9rem/1 'Caveat',cursive; color:var(--vert-feuille-deep);}
+
+/* Trois photos sans cadre, la première plus large */
+.trio{display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr); gap:28px;}
+.trio img{width:100%; height:330px; object-fit:cover; border-radius:var(--rayon); margin-bottom:18px;}
+.trio.egal{grid-template-columns:repeat(3,minmax(0,1fr));}
+.trio p{margin-bottom:.6em;}
+
+/* Lignes : intitulé, texte, prix */
+.rangs{border-top:2px solid var(--brun-bark);}
+.rangs > div{display:grid; grid-template-columns:minmax(0,260px) minmax(0,1fr) auto; gap:8px 36px; padding:24px 0; border-bottom:1px solid rgba(91,58,20,.22); align-items:baseline;}
+.rangs h3, .rangs p{margin:0;}
+
+/* Déroulé d'une venue */
+.deroule{display:flex; gap:6px; list-style:none; margin:0 0 72px; padding:0;}
+.deroule li{flex:var(--d) 1 0; min-width:104px; padding:20px 18px; background:var(--vert-feuille-deep); color:#fff; font-weight:600;}
+.deroule li:first-child{border-radius:14px 0 0 14px;}
+.deroule li:last-child{border-radius:0 14px 14px 0; background:var(--brun-clair);}
+.deroule span{display:block; font-family:'Baloo 2'; font-weight:700; font-size:1.5rem; line-height:1.1; color:#fff;}
+
+/* Vidéo sur fond sombre */
+.sombre{background:var(--brun-bark-deep); color:#F4EFE3;}
+.sombre h2{color:#fff;}
+.sombre video{width:100%; border-radius:var(--rayon); display:block; background:#000;}
+.film{display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); gap:56px; align-items:center;}
+.film.haut{grid-template-columns:minmax(0,340px) minmax(0,1fr);}
+
+/* Mosaïque de photos */
+.mosaique{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); grid-auto-rows:210px; gap:12px;}
+.mosaique img{width:100%; height:100%; object-fit:cover; border-radius:12px;}
+.mosaique .grand{grid-column:span 2; grid-row:span 2;}
+.mosaique .large{grid-column:span 2;}
+
+/* Colonnes simples */
+.colonnes{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:48px;}
+.colonnes > div{border-top:2px solid currentColor; padding-top:20px;}
+.colonnes p:last-child{margin-bottom:0;}
+.section--brun .colonnes > div{border-color:var(--jaune-moutarde);}
+.section--brun a.lien{color:var(--jaune-moutarde);}
+.repere{display:grid; grid-template-columns:repeat(4,auto); justify-content:space-between; gap:24px; margin:0 0 72px; padding:0; list-style:none;}
+.repere strong{display:block; font-family:'Baloo 2'; font-weight:800; font-size:3rem; line-height:1; color:var(--vert-feuille-deep);}
+
+@media (max-width:900px){
+  .tete{min-height:62vh;}
+  .vitrine, .film, .film.haut, .parole{grid-template-columns:minmax(0,1fr);}
+  .vitrine > img{min-height:0; height:300px;}
+  .vitrine > div{padding:40px 24px 48px;}
+  .vitrine.inverse > img{order:0;}
+  .vitrine.inverse > div{justify-self:start;}
+  .parole{gap:24px;}
+  .parole img{width:150px; height:150px;}
+  .film{gap:28px;}
+  .trio, .trio.egal{grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 16px;}
+  .trio > div:first-child{grid-column:1/-1;}
+  .trio img{height:190px;}
+  .trio > div:first-child img{height:250px;}
+  .rangs > div{grid-template-columns:minmax(0,1fr); gap:6px;}
+  .deroule{flex-direction:column; margin-bottom:56px;}
+  .deroule li{display:flex; justify-content:space-between; align-items:center; padding:14px 18px;}
+  .deroule li:first-child{border-radius:14px 14px 0 0;}
+  .deroule li:last-child{border-radius:0 0 14px 14px;}
+  .deroule span{order:2; white-space:nowrap;}
+  .mosaique{grid-template-columns:repeat(2,minmax(0,1fr)); grid-auto-rows:150px;}
+  .colonnes{grid-template-columns:minmax(0,1fr); gap:32px;}
+  .repere{grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:48px;}
+}
